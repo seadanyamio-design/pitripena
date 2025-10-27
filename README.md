@@ -1,2 +1,2 @@
 # pitripena
-prakten pyton
+praktek pyton
